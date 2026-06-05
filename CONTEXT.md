@@ -1,12 +1,12 @@
 # RepoBrief: repobrief
 
-Generated: 2026-06-05T14:09:20.399Z
+Generated: 2026-06-05T14:17:18.398Z
 Root: `C:\Users\PC\Documents\Codex\2026-06-05\goal-github-github-star-10k-repository\outputs\repobrief`
 
 ## Snapshot
 
-- Files indexed: 18 of 18
-- Size indexed: 33.0 KB
+- Files indexed: 19 of 19
+- Size indexed: 36.6 KB
 - Stack: Node.js, CLI
 - Package manager: npm
 - Manifests: package.json
@@ -25,15 +25,15 @@ Root: `C:\Users\PC\Documents\Codex\2026-06-05\goal-github-github-star-10k-reposi
 
 ## Language Mix
 
-- MD: 10 files, 9.0 KB
+- MD: 11 files, 12.6 KB
 - JavaScript: 5 files, 21.8 KB
 - Plain text / config: 1 files, 1.1 KB
-- JSON: 1 files, 872 B
+- JSON: 1 files, 892 B
 - YAML: 1 files, 318 B
 
 ## Directory Map
 
-- `.`: 7 files, 6.4 KB
+- `.`: 8 files, 10.0 KB
 - `src`: 4 files, 19.8 KB
 - `.github`: 4 files, 973 B
 - `docs`: 1 files, 3.4 KB
@@ -61,7 +61,8 @@ Root: `C:\Users\PC\Documents\Codex\2026-06-05\goal-github-github-star-10k-reposi
 - `CODE_OF_CONDUCT.md` (331 B)
 - `CONTRIBUTING.md` (686 B)
 - `LICENSE` (1.1 KB)
-- `package.json` (872 B)
+- `package.json` (892 B)
+- `README_KO.md` (3.6 KB)
 - `README.md` (3.0 KB)
 - `SECURITY.md` (348 B)
 

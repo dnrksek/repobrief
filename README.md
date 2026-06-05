@@ -1,5 +1,7 @@
 # repobrief
 
+[English](README.md) | [한국어](README_KO.md)
+
 Turn any repository into a compact briefing for AI coding agents.
 
 `repobrief` scans a local codebase and writes the context a coding agent usually needs first: stack, commands, entry points, directory map, language mix, risk notes, and a compact file index. It runs offline, has no dependencies, and works before a project has perfect docs.
