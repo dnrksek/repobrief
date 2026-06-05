@@ -1,0 +1,39 @@
+{
+  "name": "repobrief",
+  "version": "0.1.0",
+  "description": "Generate compact, agent-ready briefings for any codebase.",
+  "type": "module",
+  "bin": {
+    "repobrief": "./bin/repobrief.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "brief": "node ./bin/repobrief.js --output CONTEXT.md",
+    "check": "node --check ./bin/repobrief.js && node --check ./src/cli.js && node --check ./src/index.js && node --check ./src/renderers.js && node --check ./src/scanner.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-agents",
+    "coding-agents",
+    "context-engineering",
+    "developer-tools",
+    "cli",
+    "mcp",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "author": "repobrief contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
